@@ -4,52 +4,76 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arguably Technologies LLC</title>
-<meta name="description" content="Arguably Technologies LLC is an independent software company. We are building Free Hands, a home-cleaning booking app.">
+<meta name="description" content="Arguably Technologies builds technical solutions for a global market: software, data, applied AI and cloud infrastructure.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
   @font-face { font-family: "Bricolage Grotesque"; src: url("font.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
-  :root { --blue: #1f3fd6; --paper: #ffffff; --soft: #dbe2ff; --line: #6f86ea; }
-  * { box-sizing: border-box; margin: 0; }
-  body {
-    min-height: 100vh; display: flex; flex-direction: column;
-    padding: clamp(1.5rem, 4vw, 3.5rem);
-    background: var(--blue); color: var(--paper);
-    font: 400 1.125rem/1.55 "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
-  }
-  header { font-weight: 600; }
-  main { flex: 1; padding: clamp(3rem, 9vh, 7rem) 0; }
-  h1 {
-    max-width: 13ch; font-weight: 600; text-wrap: balance;
-    font-size: clamp(2.75rem, 8vw, 6.25rem); line-height: .98; letter-spacing: -.035em;
-  }
-  .about { max-width: 34rem; margin-top: clamp(2rem, 5vh, 3.5rem); }
-  .about p + p { margin-top: 1rem; }
-  a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
-  a:hover { text-decoration-thickness: 2px; }
-  a:focus-visible { outline: 3px solid var(--paper); outline-offset: 4px; }
-  footer {
-    display: flex; flex-wrap: wrap; gap: 1rem 3rem; justify-content: space-between;
-    padding-top: 1.25rem; border-top: 1px solid var(--line);
-    font-size: 1rem; color: var(--soft);
-  }
+  :root { --blue: #1f3fd6; --ink: #14206b; --paper: #ffffff; --mist: #e6ebff; --line: #b9c5fb; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--paper); color: var(--ink); font: 400 1.125rem/1.6 "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif; }
+  section, .hero { padding: clamp(4rem, 11vh, 7.5rem) 1.5rem; }
+  .col { max-width: 40rem; margin: 0 auto; }
+  h1, h2 { font-weight: 600; letter-spacing: -.03em; line-height: 1.02; text-wrap: balance; }
+  h1 { font-size: clamp(2.75rem, 10vw, 5rem); }
+  h2 { font-size: clamp(2rem, 6.5vw, 3rem); }
+  h3 { font-size: 1.375rem; font-weight: 600; line-height: 1.25; letter-spacing: -.01em; }
+  p { text-wrap: pretty; }
+  .lead { font-size: 1.3125rem; line-height: 1.5; margin-top: 1.5rem; }
+  .hero { background: var(--blue); color: var(--paper); min-height: 100vh; min-height: 100svh; padding-top: 2rem; }
+  .name { font-weight: 600; }
+  .globe { display: block; width: min(17rem, 62vw); margin: clamp(2.5rem, 8vh, 5rem) 0 clamp(2rem, 6vh, 3.5rem); fill: none; stroke: currentColor; stroke-width: 1.5; }
+  ul, ol { list-style: none; margin-top: 2.5rem; }
+  .services li { padding: 1.75rem 0; border-top: 1px solid var(--line); }
+  .services li:last-child { border-bottom: 1px solid var(--line); }
+  li p { margin-top: .5rem; }
+  .process { background: var(--mist); }
+  .process ol { counter-reset: s; }
+  .process li { counter-increment: s; position: relative; padding: 0 0 2.75rem 4rem; }
+  .process li:last-child { padding-bottom: 0; }
+  .process li::before { content: counter(s); position: absolute; left: 0; top: -.35rem; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: var(--blue); color: var(--paper); font-weight: 600; display: grid; place-items: center; }
+  .process li:not(:last-child)::after { content: ""; position: absolute; left: calc(1.25rem - 1px); top: 2.15rem; bottom: .35rem; width: 2px; background: var(--line); }
+  .text p + p { margin-top: 1.25rem; }
+  .text h2 + p { margin-top: 1.5rem; }
+  .close { background: var(--blue); color: var(--paper); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 </head>
 <body>
-  <header>Arguably Technologies</header>
+<main>
+  <div class="hero"><div class="col">
+    <p class="name">Arguably Technologies</p>
+    <svg class="globe" viewBox="0 0 320 320" aria-hidden="true"><circle cx="160" cy="160" r="150"/><path d="M160 10V310M10 160H310"/><ellipse cx="160" cy="160" rx="57.4" ry="150"/><ellipse cx="160" cy="160" rx="106.1" ry="150"/><ellipse cx="160" cy="160" rx="138.6" ry="150"/><path d="M21.4 217.4H298.6"/><path d="M21.4 102.6H298.6"/><path d="M53.9 266.1H266.1"/><path d="M53.9 53.9H266.1"/><path d="M102.6 298.6H217.4"/><path d="M102.6 21.4H217.4"/></svg>
+    <h1>Technical solutions, built for a global market.</h1>
+    <p class="lead">We are an independent technology company. We design, build and run software that helps people and businesses work better, wherever they are.</p>
+  </div></div>
 
-  <main>
-    <h1>We make useful software. Arguably.</h1>
-    <div class="about">
-      <p>Arguably Technologies is a small, independent software company. We design, build and run our own products.</p>
-      <p>We're currently building Free Hands, a mobile app for booking home cleaning.</p>
-      <p>Questions or support: <a href="mailto:ruslan0gumerov@gmail.com">ruslan0gumerov@gmail.com</a></p>
-    </div>
-  </main>
+  <section><div class="col">
+    <h2>What we do</h2>
+    <ul class="services"><li><h3>Software engineering</h3><p>Web platforms, mobile apps and internal tools, designed around the people who use them and built to be maintained.</p></li><li><h3>Data and automation</h3><p>Pipelines, integrations and workflows that move information where it is needed and take repetitive work off people's hands.</p></li><li><h3>Applied AI</h3><p>Practical use of machine learning and language models, where they solve a real problem better than simpler tools.</p></li><li><h3>Cloud infrastructure</h3><p>Hosting, deployment and monitoring that keep systems secure, available and ready to grow.</p></li><li><h3>Technical consulting</h3><p>Independent advice on architecture, technology choices and the path from an idea to a working product.</p></li></ul>
+  </div></section>
 
-  <footer>
-    <span>© 2026 Arguably Technologies LLC</span>
-    <!-- Replace with the registered address exactly as filed -->
-    <span>Registered in Wyoming, USA</span>
-  </footer>
+  <section class="process"><div class="col">
+    <h2>How we work</h2>
+    <ol><li><h3>Understand</h3><p>We start with the problem: who has it, what it costs them, and what a good result looks like.</p></li><li><h3>Build</h3><p>We work in short cycles and put working software in front of people early, so decisions rest on evidence.</p></li><li><h3>Run</h3><p>We stay with what we ship. We monitor it, fix it and improve it as needs change.</p></li></ol>
+  </div></section>
+
+  <section class="text"><div class="col">
+    <h2>Working globally</h2>
+    <p>Good technology travels well. We work remotely by default and build with an international audience in mind, from languages and currencies to time zones and local rules.</p>
+    <p>That shapes our technical choices too. We favour proven tools, clear documentation and systems that perform well on any connection or device.</p>
+  </div></section>
+
+  <section class="text"><div class="col">
+    <h2>What we care about</h2>
+    <p>Privacy: we collect only the data a product needs to work.</p>
+    <p>Reliability: a feature is finished when it keeps working, not when it first ships.</p>
+    <p>Simplicity: the best solution is usually the one that is easiest to explain.</p>
+  </div></section>
+
+  <section class="close"><div class="col">
+    <h2>Useful software for people everywhere. Arguably.</h2>
+  </div></section>
+</main>
 </body>
 </html>
