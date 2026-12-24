@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arguably Technologies LLC</title>
+<meta name="description" content="Arguably Technologies LLC is an independent software company. We are building Free Hands, a home-cleaning booking app.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+  @font-face { font-family: "Bricolage Grotesque"; src: url("font.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+  :root { --blue: #1f3fd6; --paper: #ffffff; --soft: #dbe2ff; --line: #6f86ea; }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    min-height: 100vh; display: flex; flex-direction: column;
+    padding: clamp(1.5rem, 4vw, 3.5rem);
+    background: var(--blue); color: var(--paper);
+    font: 400 1.125rem/1.55 "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  }
+  header { font-weight: 600; }
+  main { flex: 1; padding: clamp(3rem, 9vh, 7rem) 0; }
+  h1 {
+    max-width: 13ch; font-weight: 600; text-wrap: balance;
+    font-size: clamp(2.75rem, 8vw, 6.25rem); line-height: .98; letter-spacing: -.035em;
+  }
+  .about { max-width: 34rem; margin-top: clamp(2rem, 5vh, 3.5rem); }
+  .about p + p { margin-top: 1rem; }
+  a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible { outline: 3px solid var(--paper); outline-offset: 4px; }
+  footer {
+    display: flex; flex-wrap: wrap; gap: 1rem 3rem; justify-content: space-between;
+    padding-top: 1.25rem; border-top: 1px solid var(--line);
+    font-size: 1rem; color: var(--soft);
+  }
+</style>
+</head>
+<body>
+  <header>Arguably Technologies</header>
+
+  <main>
+    <h1>We make useful software. Arguably.</h1>
+    <div class="about">
+      <p>Arguably Technologies is a small, independent software company. We design, build and run our own products.</p>
+      <p>We're currently building Free Hands, a mobile app for booking home cleaning.</p>
+      <p>Questions or support: <a href="mailto:ruslan0gumerov@gmail.com">ruslan0gumerov@gmail.com</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <span>© 2026 Arguably Technologies LLC</span>
+    <!-- Replace with the registered address exactly as filed -->
+    <span>Registered in Wyoming, USA</span>
+  </footer>
+</body>
+</html>
